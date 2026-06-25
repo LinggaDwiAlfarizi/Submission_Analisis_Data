@@ -69,4 +69,8 @@ http://localhost:8501
 
 ## Author
 
+<<<<<<< HEAD
 Dicoding Data Analysis Project
+=======
+Dicoding Data Analysis Project
+>>>>>>> e5f0fe2dc826e45623bd82e558310f4f0d4db2e7
