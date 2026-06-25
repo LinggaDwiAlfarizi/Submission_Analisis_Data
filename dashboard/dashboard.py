@@ -15,9 +15,14 @@ st.set_page_config(
 # ==================================================
 # Load Dataset
 # ==================================================
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_PATH = BASE_DIR / "main_data.csv"
+
 @st.cache_data
 def load_data():
-    df = pd.read_csv("main_data.csv")
+    df = pd.read_csv(DATA_PATH)
     df["dteday"] = pd.to_datetime(df["dteday"])
     return df
 
